@@ -1,0 +1,7 @@
+{
+  "items": [
+    {"name": "Notebook", "quantity": 3, "unit_price": 1200},
+    {"name": "Pen", "quantity": 2, "unit_price": 500}
+  ],
+  "printed_total": 4500
+}
